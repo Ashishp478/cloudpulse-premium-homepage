@@ -15,7 +15,7 @@ To build a polished, production-ready frontend project for **CloudPulse**, I sel
 Under the assignment timeline, I prioritized a **highly polished, responsive frontend user experience with functional interactive product state** over building a full backend database and authentication system.
 
 All telemetry metrics and alerts operate on structured, believable sample data with local state handlers. With an additional production week, I would:
-- Connect the dashboard tabs to a WebSocket or gRPC OpenTelemetry stream for live metric feeds.
+- Connect the dashboard to an OpenTelemetry-based telemetry pipeline (for example, OTLP over gRPC) or a WebSocket-based live update layer for live metric feeds.
 - Implement role-based workspace authentication and multi-region filtering.
 - Persist alert acknowledgements to a backend store.
 
@@ -25,4 +25,4 @@ AI tools were used intentionally as a pair-programming partner during developmen
 - **Scaffolding & Layout Assistance**: AI assisted in scaffolding initial component prop structures and baseline Tailwind classes.
 - **Copy Refinement**: AI helped refine technical messaging to maintain an honest tone without artificial customer claims.
 - **Personal Review & Verification**: Every component logic line, CSS grid breakpoint, Framer Motion transition, accessibility attribute (`aria-expanded`, focus rings), and state transition was personally reviewed, tested, and optimized.
-- **Developer Defense**: I fully understand and can defend every architectural choice and implementation detail during technical interview evaluation.
+- **Developer Defense**: I reviewed and verified the submitted implementation and can explain and defend the major architectural, UI, state-management, and accessibility decisions during technical evaluation.
